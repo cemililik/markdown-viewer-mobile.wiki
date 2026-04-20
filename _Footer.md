@@ -1,0 +1,1 @@
+Mobile Markdown Viewer · [Apache-2.0](https://github.com/cemililik/markdown-viewer-mobile/blob/main/LICENSE) · © 2026 Cemil ILIK · Wiki content mirrors the canonical docs under [`docs/`](https://github.com/cemililik/markdown-viewer-mobile/tree/main/docs) — when in doubt, the repo is the source of truth.
